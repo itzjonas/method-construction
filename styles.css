@@ -813,11 +813,6 @@ main {
   clip-path: inset(0 50% 0 0);
 }
 
-/* Subtle vintage/before treatment on the prototype demo photo */
-.ba-before-img {
-  filter: saturate(0.28) contrast(0.92) brightness(0.86) sepia(0.22);
-}
-
 .ba-divider {
   position: absolute;
   top: 0;

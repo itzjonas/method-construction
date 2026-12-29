@@ -11,7 +11,7 @@ const PROJECTS = [
     size: '29 Residential Lots · Oregon Coast',
     year: 'Active Development',
     scope: 'Land Development & New Construction',
-    image: './assets/riverfront-cathlamet.jpg',
+    image: './assets/lincoln-city-coast.jpg',
     summary:
       'Method Design Construction’s flagship Oregon Coast land development—a 29-lot residential subdivision in Lincoln City showcasing full-scale site planning, infrastructure, and coastal new construction. Individual lot sales will be represented via Coldwell Banker on a dedicated subdivision microsite.',
     highlights: [
@@ -91,7 +91,7 @@ const PROJECTS = [
     size: '700 SF Rear Addition',
     year: 'Completed',
     scope: 'Renovation & Addition',
-    image: './assets/hero-pnw.jpg',
+    image: './assets/bridle-lane-remodel.jpg',
     summary:
       'A 700 sq ft rear architectural addition transforming an existing Portland home with an expanded kitchen, open dining area, and a serene primary suite with walk-in closet and spa bath.',
     highlights: [
@@ -111,7 +111,7 @@ const PROJECTS = [
     size: '6,000 SF + ADU',
     year: 'In Planning & Permitting',
     scope: 'Architectural Concept',
-    image: './assets/hero-pnw.jpg',
+    image: './assets/california-st-steep-slope.jpg',
     summary:
       'A contemporary steep-slope residence engineered for panoramic Mt. Hood views—featuring an elevated driveway, eco-rooftop deck, integrated ADU, sauna, theater, and residential elevator.',
     highlights: [
@@ -131,7 +131,7 @@ const PROJECTS = [
     size: '4-Story Home + Unit B ADU',
     year: '2016',
     scope: 'Urban Infill Development',
-    image: './assets/adu-portland.jpg',
+    image: './assets/delaware-middle-housing.jpg',
     summary:
       'Smart urban infill maximizing a narrow North Portland lot with a four-story contemporary single-family residence and an independent Unit B accessory dwelling unit.',
     highlights: [
