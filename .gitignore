@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Local demo screenshots (shareable exports, not part of site bundle)
+screenshots/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Node / Build artifacts (future-proofing)
+node_modules/
+dist/
+build/
+.vite/
+.cache/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
