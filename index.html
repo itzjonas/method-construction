@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Method Design Construction | Architectural Design-Build in Portland, OR &amp; WA</title>
+    <meta
+      name="description"
+      content="Established in 2005, Method Design Construction delivers custom homes, ADUs, steep-slope builds, and architectural remodels across Oregon and Washington."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- ======================== HEADER ======================== -->
+    <header id="site-header" class="site-header is-hero-overlay">
+      <div class="container header-inner">
+        <a href="#home" class="brand-link" data-route="home" aria-label="Method Design Construction Home">
+          <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="36" height="36" stroke="currentColor" stroke-width="1.5" />
+            <path d="M10 30V11L20 22L30 11V30" stroke="#9C7A54" stroke-width="2" stroke-linecap="square" />
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">Method Design</span>
+            <span class="brand-sub">Construction &middot; Est. 2005</span>
+          </span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a href="#home" class="nav-link is-active" data-route="home">Home</a>
+          <a href="#projects" class="nav-link" data-route="projects">Projects</a>
+          <a href="#process" class="nav-link" data-route="process">Process &amp; Services</a>
+          <a href="#about" class="nav-link" data-route="about">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="tel:+15036888298" class="header-phone">(503) 688-8298</a>
+          <a href="#consultation" class="btn btn-cedar" data-route="consultation">Schedule Consultation</a>
+        </div>
+
+        <button
+          id="menu-toggle"
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          Menu
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="#home" class="nav-link" data-route="home">Home</a>
+        <a href="#projects" class="nav-link" data-route="projects">Projects</a>
+        <a href="#process" class="nav-link" data-route="process">Process &amp; Services</a>
+        <a href="#about" class="nav-link" data-route="about">About</a>
+        <a href="#consultation" class="nav-link" data-route="consultation">Schedule Consultation</a>
+      </nav>
+      <div style="margin-top: auto; display: grid; gap: 0.75rem;">
+        <a href="tel:+15036888298" class="btn btn-outline-light">Call (503) 688-8298</a>
+        <a href="mailto:methoddesignconstruction@gmail.com" style="font-size: 0.85rem; opacity: 0.75;">
+          methoddesignconstruction@gmail.com
+        </a>
+      </div>
+    </div>
+
+    <main>
+      <!-- ======================== HOME VIEW ======================== -->
+      <section class="page-view is-active" data-view="home">
+        <div class="hero">
+          <img
+            src="./assets/hero-pnw.jpg"
+            alt="Custom modern Pacific Northwest residence with cedar siding and glowing glass in Portland evergreens"
+            class="hero-media"
+            fetchpriority="high"
+            width="1600"
+            height="900"
+          />
+          <div class="hero-scrim" aria-hidden="true"></div>
+          <div class="container hero-content">
+            <span class="eyebrow" style="color: #d8be9e;">Oregon &amp; Washington Design-Build</span>
+            <h1 class="serif-heading">Custom New Construction, Remodels &amp; Land Development.</h1>
+            <p class="hero-sub">
+              Steep-slope residences, major structural remodels, Oregon middle housing, ADUs, and
+              coastal subdivisions—built under one roof since 2005.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-cedar" data-route="projects">Explore Flagship Work</a>
+              <a href="#consultation" class="btn btn-outline-light" data-route="consultation">
+                Start a Project Inquiry
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="trust-bar">
+          <div class="container">
+            <ul class="trust-list">
+              <li><span class="trust-dot" aria-hidden="true"></span> New Construction &amp; Major Remodels</li>
+              <li><span class="trust-dot" aria-hidden="true"></span> Land Development &amp; Middle Housing</li>
+              <li><span class="trust-dot" aria-hidden="true"></span> Licensed in OR &amp; WA</li>
+              <li><span class="trust-dot" aria-hidden="true"></span> Single-Source Design-Build</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Selected Work -->
+        <div class="section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <span class="eyebrow">01 / Flagship Work</span>
+                <h2 class="serif-heading">Engineered for Challenging Sites &amp; Bold Architecture</h2>
+              </div>
+              <a href="#projects" class="btn btn-outline-dark" data-route="projects">
+                View All Projects &rarr;
+              </a>
+            </div>
+            <div id="featured-projects-grid" class="featured-grid"></div>
+          </div>
+        </div>
+
+        <!-- Process Teaser -->
+        <div class="section section-alt">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <span class="eyebrow">02 / The Method Approach</span>
+                <h2 class="serif-heading">Clarity from Concept to Keys</h2>
+              </div>
+              <a href="#process" class="btn btn-outline-dark" data-route="process">
+                Explore Process &amp; Services &rarr;
+              </a>
+            </div>
+            <div class="process-grid">
+              <article class="process-step">
+                <div class="step-num">01</div>
+                <h3>Discovery &amp; Feasibility</h3>
+                <p>Site walk, zoning and steep-slope evaluation, rough timeline, and realistic cost range.</p>
+              </article>
+              <article class="process-step">
+                <div class="step-num">02</div>
+                <h3>Concept &amp; Architecture</h3>
+                <p>In-house 3D architectural design—or seamless collaboration with a licensed architect when needed.</p>
+              </article>
+              <article class="process-step">
+                <div class="step-num">03</div>
+                <h3>Lean Budget &amp; Permits</h3>
+                <p>Transparent scope control, permitting navigation, and green-building incentive alignment.</p>
+              </article>
+              <article class="process-step">
+                <div class="step-num">04</div>
+                <h3>Precision Build</h3>
+                <p>Dedicated project management alongside licensed, local minority-owned trade partners.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <span class="eyebrow">03 / Client Perspectives</span>
+                <h2 class="serif-heading">Trusted Across Multi-Project Relationships</h2>
+              </div>
+            </div>
+            <div class="testimonials-grid">
+              <article class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="testimonial-quote">
+                  &ldquo;Outstanding work! Larry has done multiple home remodeling and new construction
+                  projects for us—thoughtful design, honest communication, and dependable execution.&rdquo;
+                </p>
+                <div class="testimonial-author">Dan Z. &middot; Portland Homeowner (Verified Client)</div>
+              </article>
+
+              <article class="testimonial-card is-placeholder">
+                <div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="testimonial-quote" style="color: var(--ink-muted);">
+                  &ldquo;[Client Testimonial Slot — Ready for an updated custom home or ADU client review to replace the old GoDaddy placeholder.]&rdquo;
+                </p>
+                <div class="testimonial-author">SW Portland Client &middot; Custom Home + ADU</div>
+              </article>
+
+              <article class="testimonial-card is-placeholder">
+                <div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="testimonial-quote" style="color: var(--ink-muted);">
+                  &ldquo;[Client Testimonial Slot — Ready for a Cathlamet, WA or remodel client quote highlighting schedule &amp; budget clarity.]&rdquo;
+                </p>
+                <div class="testimonial-author">Washington Client &middot; Riverfront Residence</div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dark CTA Band -->
+        <div class="section section-dark">
+          <div class="container" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2rem;">
+            <div style="max-width: 600px;">
+              <span class="eyebrow">Start Your Project</span>
+              <h2 class="serif-heading" style="font-size: clamp(2.1rem, 4.2vw, 3.2rem); margin-bottom: 0.75rem;">
+                Let&rsquo;s bring your ideas to life.
+              </h2>
+              <p style="color: var(--ink-on-dark-muted); margin: 0;">
+                Share your lot, remodel vision, or concept—we&rsquo;ll discuss feasibility, timeline, and
+                projected cost in a free initial consultation and reply within 48 hours.
+              </p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.9rem;">
+              <a href="#consultation" class="btn btn-cedar" data-route="consultation">Schedule a Consultation</a>
+              <a href="tel:+15036888298" class="btn btn-outline-light">Call (503) 688-8298</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================== PROJECTS VIEW ======================== -->
+      <section class="page-view" data-view="projects">
+        <div class="page-header-band">
+          <div class="container">
+            <span class="eyebrow">Portfolio Archive</span>
+            <h1 class="serif-heading">Selected Projects</h1>
+            <p class="page-lead">
+              Custom residences, accessory dwelling units, urban infill, architectural remodels, and
+              steep-slope design concepts across Portland and Southwest Washington. Click any project
+              for full specifications.
+            </p>
+            <div class="filter-bar" role="group" aria-label="Filter projects by category">
+              <button type="button" class="filter-btn is-active" data-filter="All" aria-pressed="true">All</button>
+              <button type="button" class="filter-btn" data-filter="New Construction" aria-pressed="false">New Construction</button>
+              <button type="button" class="filter-btn" data-filter="Major Remodels" aria-pressed="false">Major Remodels</button>
+              <button type="button" class="filter-btn" data-filter="Land & Middle Housing" aria-pressed="false">Land &amp; Middle Housing</button>
+              <button type="button" class="filter-btn" data-filter="ADUs" aria-pressed="false">ADUs</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="container">
+            <div id="all-projects-grid" class="projects-grid"></div>
+
+            <!-- Interactive Before/After Remodel Showcase -->
+            <div class="before-after-band">
+              <div class="ba-viewer">
+                <img
+                  src="./assets/interior-cheltenham.jpg"
+                  alt="Completed modern remodel interior"
+                  class="ba-img"
+                  loading="lazy"
+                  width="800"
+                  height="500"
+                />
+                <div id="ba-before-layer" class="ba-before-layer">
+                  <img
+                    src="./assets/interior-cheltenham.jpg"
+                    alt="Pre-renovation state preview"
+                    class="ba-img ba-before-img"
+                    loading="lazy"
+                    width="800"
+                    height="500"
+                  />
+                </div>
+                <span class="ba-label ba-label-before">Before</span>
+                <span class="ba-label ba-label-after">After</span>
+                <div id="ba-divider" class="ba-divider" aria-hidden="true">
+                  <div class="ba-handle">&harr;</div>
+                </div>
+                <input
+                  id="ba-range"
+                  type="range"
+                  min="5"
+                  max="95"
+                  value="50"
+                  class="ba-range"
+                  aria-label="Slide to compare before and after remodel"
+                />
+              </div>
+
+              <div>
+                <span class="eyebrow">Remodel Transformation Preview</span>
+                <h2 class="serif-heading" style="font-size: 2.1rem; margin-bottom: 0.75rem;">
+                  NW Bridle Lane &amp; N. Swenson St.
+                </h2>
+                <p style="color: var(--ink-secondary); font-size: 0.94rem; margin-bottom: 1.25rem;">
+                  Instead of leading with raw demolition photos, our redesigned remodel showcase pairs
+                  each finished space with an interactive <strong>Before / After</strong> slider—drag the
+                  handle to preview how your real remodel photography will present.
+                </p>
+                <a href="#consultation" class="btn btn-dark" data-route="consultation" data-scope="Major Remodel">
+                  Plan a Major Remodel &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================== PROCESS & SERVICES VIEW ======================== -->
+      <section class="page-view" data-view="process">
+        <div class="page-header-band">
+          <div class="container">
+            <span class="eyebrow">How We Work</span>
+            <h1 class="serif-heading">Process &amp; Strategy</h1>
+            <p class="page-lead">
+              A disciplined design-build methodology combining architectural vision, lean budget
+              management, green building standards, and deep local trade partnerships.
+            </p>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <span class="eyebrow">4-Stage Roadmap</span>
+                <h2 class="serif-heading">The Method Process</h2>
+              </div>
+            </div>
+            <div class="process-grid">
+              <article class="process-step">
+                <div class="step-num">01</div>
+                <h3>Discovery &amp; Feasibility</h3>
+                <p>
+                  We review your site, zoning setbacks, steep-slope conditions, and goals to establish a
+                  grounded budget and timeline before you commit to full drawings.
+                </p>
+              </article>
+              <article class="process-step">
+                <div class="step-num">02</div>
+                <h3>Concept &amp; Architecture</h3>
+                <p>
+                  We produce custom 3D concepts and architectural plans in-house—or partner with a
+                  licensed architect for complex structural scopes.
+                </p>
+              </article>
+              <article class="process-step">
+                <div class="step-num">03</div>
+                <h3>Transparent Budget &amp; Permits</h3>
+                <p>
+                  Line-item cost control, city permitting navigation, and eligibility checks for Energy
+                  Trust of Oregon, Earth Advantage, and Prosper Portland programs.
+                </p>
+              </article>
+              <article class="process-step">
+                <div class="step-num">04</div>
+                <h3>Precision Build</h3>
+                <p>
+                  Hands-on general contracting and scheduling with licensed local minority-owned
+                  subcontractors through final walkthrough.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="section section-alt">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <span class="eyebrow">Core Capabilities</span>
+                <h2 class="serif-heading">Six Pillars of Our Strategy</h2>
+              </div>
+            </div>
+            <div class="capabilities-grid">
+              <article class="capability-card">
+                <h3>Steep-Slope &amp; Complex New Construction</h3>
+                <p>Full design-build execution for hillside, riverfront, and technically demanding parcels that require creative structural engineering.</p>
+              </article>
+              <article class="capability-card">
+                <h3>Major Structural Remodels &amp; Additions</h3>
+                <p>Whole-home architectural transformations, second-story and rear additions, and layout re-engineering built to feel seamless from day one.</p>
+              </article>
+              <article class="capability-card">
+                <h3>Site-Responsive Custom Design</h3>
+                <p>Contemporary Pacific Northwest architecture modeled in-house to capture views, natural daylight, and enduring material warmth.</p>
+              </article>
+              <article class="capability-card">
+                <h3>Lean Budget &amp; Schedule Discipline</h3>
+                <p>Value engineering during design—not after framing—so ambitious architectural scopes stay grounded in real construction costs.</p>
+              </article>
+              <article class="capability-card">
+                <h3>Land Development &amp; Subdivisions</h3>
+                <p>Raw-land feasibility, platting, and coastal or hillside infrastructure—including our current 29-lot subdivision in Lincoln City, Oregon.</p>
+              </article>
+              <article class="capability-card">
+                <h3>Oregon Middle Housing &amp; ADUs</h3>
+                <p>Architecturally cohesive duplexes, triplexes, townhomes, and detached ADUs leveraging Oregon&rsquo;s newly expanded middle-housing allowances.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================== ABOUT VIEW ======================== -->
+      <section class="page-view" data-view="about">
+        <div class="page-header-band">
+          <div class="container">
+            <span class="eyebrow">About the Firm</span>
+            <h1 class="serif-heading">Design-Build Craftsmanship Since 2005</h1>
+            <p class="page-lead">
+              Led by principal Larry R. Cowlishaw, Method Design Construction unites architectural
+              thinking with hands-on construction management across Oregon and Washington.
+            </p>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="container about-split">
+            <div class="about-copy">
+              <span class="eyebrow">Principal &amp; Founder</span>
+              <h2 class="serif-heading" style="font-size: 2.3rem; margin-bottom: 1.25rem;">
+                Larry R. Cowlishaw
+              </h2>
+              <p>
+                Established in 2005 in Portland, Oregon, Method Design Construction was built around a
+                simple conviction: homeowners get better architecture, tighter budgets, and fewer
+                surprises when design and construction operate as one cohesive team.
+              </p>
+              <p>
+                Whether creating custom in-house designs for a new residence or collaborating closely
+                with licensed structural engineers and architects on complex steep-slope sites, Larry
+                oversees every detail from initial concept through final inspection.
+              </p>
+              <h3 class="serif-heading" style="font-size: 1.7rem; margin: 2rem 0 0.75rem;">
+                Commitment to Local &amp; Diverse Trades
+              </h3>
+              <p>
+                We take pride in building lasting community equity by partnering exclusively with
+                licensed subcontractors from local minority-owned businesses across the Portland metro
+                area and Southwest Washington.
+              </p>
+              <div style="margin-top: 2rem;">
+                <a href="#consultation" class="btn btn-cedar" data-route="consultation">
+                  Meet With Larry &rarr;
+                </a>
+              </div>
+            </div>
+
+            <aside class="credentials-card">
+              <div class="portrait-slot">
+                <strong>Founder Portrait Slot</strong>
+                <span style="font-size: 0.82rem;">Ready for a crisp editorial portrait of Larry R. Cowlishaw or an on-site studio photo.</span>
+              </div>
+              <ul class="credentials-list">
+                <li>
+                  <span class="cred-label">Established</span>
+                  <span class="cred-value">2005 &middot; Portland, OR</span>
+                </li>
+                <li>
+                  <span class="cred-label">Oregon License</span>
+                  <span class="cred-value">OR CCB #[Verify Number]</span>
+                </li>
+                <li>
+                  <span class="cred-label">Washington License</span>
+                  <span class="cred-value">WA LIC #[Verify Number]</span>
+                </li>
+                <li>
+                  <span class="cred-label">Service Area</span>
+                  <span class="cred-value">Oregon &amp; SW Washington</span>
+                </li>
+                <li>
+                  <span class="cred-label">Green Programs</span>
+                  <span class="cred-value">Energy Trust &amp; Earth Advantage</span>
+                </li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================== CONSULTATION VIEW ======================== -->
+      <section class="page-view" data-view="consultation">
+        <div class="page-header-band">
+          <div class="container">
+            <span class="eyebrow">Schedule a Consultation</span>
+            <h1 class="serif-heading">Let&rsquo;s Bring Your Ideas to Life</h1>
+            <p class="page-lead">
+              Project timelines and costs vary depending on site and scope. Share your project below
+              for a free initial consultation—we review feasibility, timeline, and projected cost and
+              respond to all inquiries within 48 hours.
+            </p>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="container consult-grid">
+            <div class="consult-info-card">
+              <span class="eyebrow">Direct Contact</span>
+              <h2 class="serif-heading">Start a Conversation</h2>
+              <p>
+                Prefer to talk through your lot or remodel directly? Call or email us anytime—we serve
+                homeowners and developers throughout Portland, Oregon and Southwest Washington.
+              </p>
+
+              <ul class="contact-meta-list">
+                <li>
+                  <span class="contact-meta-label">Phone</span>
+                  <a href="tel:+15036888298" class="contact-meta-value">(503) 688-8298</a>
+                </li>
+                <li>
+                  <span class="contact-meta-label">Email</span>
+                  <a href="mailto:methoddesignconstruction@gmail.com" class="contact-meta-value">
+                    methoddesignconstruction@gmail.com
+                  </a>
+                </li>
+                <li>
+                  <span class="contact-meta-label">Location</span>
+                  <span class="contact-meta-value">Portland, Oregon &middot; Licensed in OR &amp; WA</span>
+                </li>
+                <li>
+                  <span class="contact-meta-label">Response Time</span>
+                  <span class="contact-meta-value">Within 48 hours</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="consult-form-card">
+              <span class="eyebrow">Project Inquiry</span>
+              <h2 class="serif-heading" style="font-size: 2rem; margin-bottom: 1.25rem;">
+                Tell Us About Your Project
+              </h2>
+
+              <form id="consultation-form" novalidate>
+                <div style="margin-bottom: 0.5rem; font-size: 0.82rem; font-weight: 600;">
+                  Project Type
+                </div>
+                <div class="scope-pills" role="group" aria-label="Select project type">
+                  <button type="button" class="scope-pill is-selected" data-value="New Construction" aria-pressed="true">New Construction</button>
+                  <button type="button" class="scope-pill" data-value="Major Remodel" aria-pressed="false">Major Remodel / Addition</button>
+                  <button type="button" class="scope-pill" data-value="Land & Middle Housing" aria-pressed="false">Land Dev / Middle Housing</button>
+                  <button type="button" class="scope-pill" data-value="Custom ADU" aria-pressed="false">Custom ADU</button>
+                </div>
+                <input type="hidden" id="project-scope-input" name="scope" value="New Construction" />
+
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="consult-name">Full Name *</label>
+                    <input
+                      id="consult-name"
+                      name="name"
+                      type="text"
+                      required
+                      autocomplete="name"
+                      placeholder="Jane Doe"
+                      data-error="name-error"
+                    />
+                    <div id="name-error" class="error-msg">Please enter your full name.</div>
+                  </div>
+
+                  <div class="field">
+                    <label for="consult-phone">Phone Number *</label>
+                    <input
+                      id="consult-phone"
+                      name="phone"
+                      type="tel"
+                      required
+                      autocomplete="tel"
+                      placeholder="(503) 555-0192"
+                      data-error="phone-error"
+                    />
+                    <div id="phone-error" class="error-msg">Please enter a phone number so we can reach you.</div>
+                  </div>
+
+                  <div class="field">
+                    <label for="consult-email">Email Address *</label>
+                    <input
+                      id="consult-email"
+                      name="email"
+                      type="email"
+                      required
+                      autocomplete="email"
+                      placeholder="you@example.com"
+                      data-error="email-error"
+                    />
+                    <div id="email-error" class="error-msg">Please enter a valid email address (e.g. you@example.com).</div>
+                  </div>
+
+                  <div class="field">
+                    <label for="consult-location">Project City / Neighborhood</label>
+                    <input
+                      id="consult-location"
+                      name="location"
+                      type="text"
+                      placeholder="e.g. SW Portland, Lincoln City, or SW WA"
+                    />
+                  </div>
+
+                  <div class="field">
+                    <label for="consult-budget">Estimated Project Investment *</label>
+                    <select id="consult-budget" name="budget" required style="width: 100%; padding: 0.75rem 0.9rem; background: var(--bg-stone); border: 1px solid rgba(21, 21, 20, 0.2); border-radius: var(--radius-sm); font-size: 0.94rem;">
+                      <option value="">Select estimated range</option>
+                      <option value="$250k - $500k">$250k &ndash; $500k (Major Remodel / ADU)</option>
+                      <option value="$500k - $1M">$500k &ndash; $1M (Custom Home / Whole-Home Remodel)</option>
+                      <option value="$1M+">$1M+ (Flagship Custom / Steep-Slope)</option>
+                      <option value="Multi-Unit / Land Development">Middle Housing / Multi-Lot Development</option>
+                    </select>
+                  </div>
+
+                  <div class="field">
+                    <label for="consult-site-status">Property / Lot Status</label>
+                    <select id="consult-site-status" name="site_status" style="width: 100%; padding: 0.75rem 0.9rem; background: var(--bg-stone); border: 1px solid rgba(21, 21, 20, 0.2); border-radius: var(--radius-sm); font-size: 0.94rem;">
+                      <option value="Own property or lot">I already own the home or lot</option>
+                      <option value="Evaluating a parcel">Evaluating a parcel for feasibility</option>
+                      <option value="Lincoln City / Development Inquiry">Lincoln City subdivision / lot inquiry</option>
+                    </select>
+                  </div>
+
+                  <div class="field field-full">
+                    <label for="consult-details">Timeline &amp; Project Details *</label>
+                    <span id="details-hint" class="hint">Share your target timeframe, lot status, or remodel goals.</span>
+                    <textarea
+                      id="consult-details"
+                      name="details"
+                      rows="4"
+                      required
+                      aria-describedby="details-hint"
+                      placeholder="We're planning a custom steep-slope home or major structural remodel in Portland..."
+                      data-error="details-error"
+                    ></textarea>
+                    <div id="details-error" class="error-msg">Please share a brief overview of your project.</div>
+                  </div>
+
+                  <div class="field-full" style="margin-top: 0.5rem;">
+                    <button type="submit" class="btn btn-cedar" style="width: 100%; padding-block: 0.95rem;">
+                      Request Free Consultation
+                    </button>
+                  </div>
+                </div>
+              </form>
+
+              <div id="form-confirmation" class="form-confirmation" hidden>
+                <h3>Consultation Request Received</h3>
+                <p style="margin: 0 0 1rem 0; font-size: 0.92rem;">
+                  Thank you, <strong id="confirm-name"></strong>. Your <strong id="confirm-scope"></strong> inquiry
+                  has been logged (prototype preview). In production, Larry&rsquo;s team will follow up within 48 hours.
+                </p>
+                <button id="reset-form-btn" type="button" class="btn btn-outline-dark">
+                  Submit Another Inquiry
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="brand-link" style="margin-bottom: 1rem;">
+              <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <rect x="2" y="2" width="36" height="36" stroke="currentColor" stroke-width="1.5" />
+                <path d="M10 30V11L20 22L30 11V30" stroke="#9C7A54" stroke-width="2" stroke-linecap="square" />
+              </svg>
+              <span class="brand-text">
+                <span class="brand-name">Method Design</span>
+                <span class="brand-sub">Construction Inc.</span>
+              </span>
+            </div>
+            <p style="font-size: 0.86rem; color: var(--ink-on-dark-muted); max-width: 300px; margin: 0;">
+              Architectural design-build for custom homes, ADUs, steep-slope builds, and remodels across
+              Oregon and Washington since 2005.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="#home" data-route="home">Home</a></li>
+              <li><a href="#projects" data-route="projects">Projects</a></li>
+              <li><a href="#process" data-route="process">Process &amp; Services</a></li>
+              <li><a href="#about" data-route="about">About Us</a></li>
+              <li><a href="#consultation" data-route="consultation">Schedule Consultation</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Licensing</h4>
+            <ul>
+              <li>OR CCB #[Verify Number]</li>
+              <li>WA Contractor #[Verify Number]</li>
+              <li>Energy Trust of Oregon</li>
+              <li>Earth Advantage Partner</li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="tel:+15036888298">(503) 688-8298</a></li>
+              <li><a href="mailto:methoddesignconstruction@gmail.com">methoddesignconstruction@gmail.com</a></li>
+              <li>Portland, Oregon</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 Method Construction Inc. All Rights Reserved.</span>
+          <span>methoddesignandconstruction.com</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ======================== CASE STUDY MODAL (<dialog>) ======================== -->
+    <dialog id="case-study-dialog" class="case-dialog" closedby="any" aria-labelledby="dialog-title">
+      <div class="dialog-top">
+        <h1 id="dialog-title" class="serif-heading" style="font-size: 1.7rem;">Project Title</h1>
+        <button id="dialog-close" type="button" class="dialog-close-btn" autofocus>Close &times;</button>
+      </div>
+      <div class="dialog-body">
+        <div>
+          <img id="dialog-image" src="" alt="" class="dialog-hero-img" width="900" height="560" />
+        </div>
+        <div>
+          <span class="eyebrow">Project Specifications</span>
+          <div class="dialog-specs">
+            <div class="spec-item">
+              <span class="spec-label">Category</span>
+              <span id="dialog-type" class="spec-val"></span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Size</span>
+              <span id="dialog-size" class="spec-val"></span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Location</span>
+              <span id="dialog-location" class="spec-val"></span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Scope</span>
+              <span id="dialog-scope" class="spec-val"></span>
+            </div>
+          </div>
+          <p id="dialog-summary" style="color: var(--ink-secondary); font-size: 0.94rem; margin-top: 0;"></p>
+          <ul id="dialog-highlights" style="padding-left: 1.1rem; color: var(--ink-secondary); font-size: 0.88rem; display: grid; gap: 0.45rem; margin-bottom: 1.5rem;"></ul>
+          <button id="dialog-consult-btn" type="button" class="btn btn-cedar" style="width: 100%;">
+            Discuss a Similar Project &rarr;
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- ======================== PROTOTYPE ASSET CHECKLIST DIALOG ======================== -->
+    <button id="proto-fab" type="button" class="proto-fab">Asset Swap Checklist</button>
+
+    <dialog id="prototype-notes-dialog" class="case-dialog" style="width: min(560px, calc(100vw - 2rem));" closedby="any" aria-labelledby="proto-title">
+      <div class="dialog-top">
+        <h1 id="proto-title" class="serif-heading" style="font-size: 1.55rem;">Ready for Your Updated Assets</h1>
+        <button id="proto-close" type="button" class="dialog-close-btn" autofocus>Close &times;</button>
+      </div>
+      <div style="padding: 1.5rem;">
+        <p style="margin-top: 0; color: var(--ink-secondary); font-size: 0.92rem;">
+          This clickable prototype uses temporary AI architectural imagery and placeholders where your
+          updated business assets will drop right in:
+        </p>
+        <ul style="padding-left: 1.2rem; display: grid; gap: 0.6rem; font-size: 0.9rem; color: var(--ink-primary);">
+          <li><strong>Photography:</strong> Swap <code>assets/</code> with unwatermarked project photos &amp; real Before/After shots for NW Bridle Lane / N. Swenson St.</li>
+          <li><strong>Licensing:</strong> Fill in verified <strong>Oregon CCB #</strong> (your blueprint shows 169850—please confirm) and <strong>Washington Contractor #</strong> in About &amp; Footer.</li>
+          <li><strong>Testimonials:</strong> Replace the two dashed testimonial cards on Home (which replace the current site&rsquo;s unfinished &ldquo;Title 2 / Review 2&rdquo; GoDaddy placeholders).</li>
+          <li><strong>Founder Portrait:</strong> Add a portrait of Larry R. Cowlishaw on the About page.</li>
+          <li><strong>New Projects:</strong> Add any 2025/2026 builds directly to the <code>PROJECTS</code> array in <code>app.js</code>.</li>
+        </ul>
+      </div>
+    </dialog>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
